@@ -1,0 +1,12 @@
+2026-06-01 17:24:47,597 | INFO | Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-06-01 17:24:47,600 | ERROR | General Error: API Secret required for private endpoints
+2026-06-01 17:24:47,601 | ERROR | CLI Error: API Secret required for private endpoints
+2026-06-01 17:27:54,137 | INFO | Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-06-01 17:27:54,138 | ERROR | General Error: API Secret required for private endpoints
+2026-06-01 17:27:54,140 | ERROR | CLI Error: API Secret required for private endpoints
+2026-06-01 18:32:59,635 | INFO | Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-06-01 18:32:59,637 | INFO | Mock Order Response: {'orderId': 'MOCK123456', 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': '50000'}
+2026-06-01 18:35:07,603 | INFO | Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-06-01 18:35:07,604 | INFO | Mock Order Response: {'orderId': 'MOCK123456', 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': '50000'}
+2026-06-01 18:47:16,101 | INFO | Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-06-01 18:47:16,102 | INFO | Mock Order Response: {'orderId': 'MOCK123456', 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': '50000'}
